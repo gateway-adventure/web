@@ -1,0 +1,86 @@
+
+[
+  {
+    "ID": "1796928000000",
+    "Name": "Privacy Policy",
+    "Components": [
+      "TextBox,1796928000001",
+      "TextBox,1796928000002",
+      "TextBox,1796928000003",
+      "TextBox,1796928000004",
+      "TextBox,1796928000005",
+      "TextBox,1796928000006",
+      "TextBox,1796928000007",
+      "TextBox,1796928000008",
+      "TextBox,1796928000009",
+      "TextBox,1796928000010",
+      "TextBox,1796928000011",
+      "TextBox,1796928000012",
+      "TextBox,1796928000013",
+      "TextBox,1796928000014",
+      "TextBox,1796928000015",
+      "TextBox,1796928000016",
+      "TextBox,1796928000017"
+    ]
+  },
+  {
+    "ID": "1796928000000",
+    "Name": "Terms and Conditions",
+    "Components": [
+      "TextBox,1796928000001",
+      "TextBox,1796928000002",
+      "TextBox,1796928000003",
+      "TextBox,1796928000004",
+      "TextBox,1796928000005",
+      "TextBox,1796928000006",
+      "TextBox,1796928000007",
+      "TextBox,1796928000008",
+      "TextBox,1796928000009",
+      "TextBox,1796928000010",
+      "TextBox,1796928000011",
+      "TextBox,1796928000012",
+      "TextBox,1796928000013",
+      "TextBox,1796928000014",
+      "TextBox,1796928000015",
+      "TextBox,1796928000016",
+      "TextBox,1796928000017",
+      "TextBox,1796928000018",
+      "TextBox,1796928000019",
+      "TextBox,1796928000020",
+      "TextBox,1796928000021",
+      "TextBox,1796928000022",
+      "TextBox,1796928000023",
+      "TextBox,1796928000024",
+      "TextBox,1796928000025",
+      "TextBox,1796928000026",
+      "TextBox,1796928000027",
+      "TextBox,1796928000028",
+      "TextBox,1796928000029",
+      "TextBox,1796928000030",
+      "TextBox,1796928000031"
+    ]
+  },
+{
+  "ID": "1796928000100",
+  "Name": "In-App Assumption of Risk & Waiver",
+  "Components": [
+    "TextBox,1796928000101",
+    "TextBox,1796928000102",
+    "TextBox,1796928000103",
+    "TextBox,1796928000104",
+    "TextBox,1796928000105",
+    "TextBox,1796928000106",
+    "TextBox,1796928000107",
+    "TextBox,1796928000108",
+    "TextBox,1796928000109",
+    "TextBox,1796928000110",
+    "TextBox,1796928000111",
+    "TextBox,1796928000112",
+    "TextBox,1796928000113",
+    "TextBox,1796928000114",
+    "TextBox,1796928000115"
+  ]
+}
+
+
+]
